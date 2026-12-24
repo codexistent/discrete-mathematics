@@ -1,6 +1,6 @@
 # Discrete Mathematics
 
-Solutions, notes, and exercises for **Discrete Mathematics: Elementary and Beyond** by L. Lovász, J. Pelikán, and K. Vesztergombi (currently covering Chapter 1).
+Solutions, notes, and exercises for **Discrete Mathematics: Elementary and Beyond** by L. Lovász, J. Pelikán, and K. Vesztergombi.
 
 ## Repository Structure
 
